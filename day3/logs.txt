@@ -1,0 +1,4 @@
+INPUT: calculate 10 +20
+TOOL: calculator
+OUTPUT: Result: 30
+------------------------------
